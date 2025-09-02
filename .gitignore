@@ -1,0 +1,3 @@
+*.pdf
+*.doc
+!a.pdf
